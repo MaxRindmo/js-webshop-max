@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Webshop</title>
+</head>
+<body>
+    <header>
+    <h1>Webshop</h1>
+    <button class="cart-button" type="button" aria-label="Öppna varukorgen">
+        <span aria-hidden="true">🛒</span>
+        <span class="cart-count" aria-label="0 produkter">0</span>
+    </button>
+</header>
+    <main>
+        <section>
+            <label for="sort-select">Sortera efter:</label>
+            <select id="sort-select">
+                <option value="Default">Alla produkter</option>
+                <option value="name">Namn A–Ö</option>
+                <option value="price-low">Pris: lägst först</option>
+                <option value="price-high">Pris: högst först</option>
+                <option value="category">Kategori A–Ö</option>
+            </select>
+        </section>
+        <section>
+            <h2>Produkter</h2>
+            <div id="product-list" class="product-list"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>

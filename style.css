@@ -1,0 +1,44 @@
+* {
+    box-sizing: border-box;
+}
+body{
+    font-family:Segoe UI, sans-serif;
+    background:#f4f6f8;
+    color:#222;
+}
+
+header{
+    background:white;
+    padding:1rem 2rem;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+h1{
+    color:#2563eb;
+}
+.cart-button {
+    position: relative;
+    border: 0;
+    background: transparent;
+    font-size: 1.75rem;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+
+.cart-count {
+    position: absolute;
+    top: -0.4rem;
+    right: -0.6rem;
+    min-width: 1.2rem;
+    padding: 0.1rem;
+    border-radius: 50%;
+    background: crimson;
+    color: white;
+    font-size: 0.75rem;
+    text-align: center;
+}
