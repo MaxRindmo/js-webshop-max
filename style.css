@@ -80,6 +80,30 @@ h1{
     background: #1e40af;
 }
 
+.order-sheet {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: min(300px, 100vw);
+    height: 100%;
+    background: white;
+    box-shadow: -2px 0 8px rgba(0,0,0,.1);
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.checkout-form label {
+    display: block;
+    margin-top: 0.75rem;
+}
+
+.checkout-form input {
+    display: block;
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.25rem;
+}
+
 @media (max-width: 600px) {
     .product-list {
         grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
